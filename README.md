@@ -35,7 +35,7 @@ The recordings under `Data/flow/` and
 
 ---
 
-# 反应堆游戏 — Subspace Reactor Backend (GameCore)
+# Subspace Reactor Backend (GameCore)
 
 A server-authoritative, event-driven simulation of the Icarus Installation
 subspace reactor, calibrated to The Reactor Game Wiki and the TRGWeb prototype.
